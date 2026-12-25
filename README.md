@@ -60,12 +60,6 @@ A PDF alone is not a skill. Have Claude turn it into one. Put your manual's name
 Read MANUAL.pdf and make a skill from it in .claude/skills/MANUAL/SKILL.md. Keep SKILL.md short and put the details in reference files beside it. Then make a subagent in .claude/agents that preloads this skill, and tell me the slash command.
 
 Now your agents go to work with proper instructions instead of guessing. Make the skills more specific with time. Errors drop, evidently.
-
-HOW TO GET WALKING PAX IN THE JETWAY
-
-Get SimLoad Manager by Rackham. Free, and a beast of a plugin. That's where my pax figures come from. Do give the man a warm shout-out:
-https://forums.x-plane.org/files/file/93858-simload-manager-realistic-pax-cargo-fuel-ground-operations/
-
 **KEEP IT PERSONAL!**
 Don't upload the result, unless you want lawsuits and angry Susans. Share the method, not the files.
 And don't be greedy, pass the knowledge on.
