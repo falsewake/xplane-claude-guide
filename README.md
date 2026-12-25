@@ -65,3 +65,5 @@ Don't upload the result, unless you want lawsuits and angry Susans. Share the me
 And don't be greedy, pass the knowledge on.
 
 _Not affiliated with Laminar Research, Anthropic or any add-on developer._
+
+JOIN the discord: https://discord.gg/pZwuZWnM6
